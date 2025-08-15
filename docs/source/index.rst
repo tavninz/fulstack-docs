@@ -48,4 +48,6 @@ Welcome to the comprehensive guide for Full-Stack Development. This documentatio
    fastapi/index
    docker/index
    devops/index
+   cicd/index
+   git/index
 

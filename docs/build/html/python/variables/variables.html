@@ -3,7 +3,7 @@
   <head><meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width,initial-scale=1"/>
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="../../genindex.html" /><link rel="search" title="Search" href="../../search.html" /><link rel="next" title="Python Data Types" href="../datatypes/datatypes.html" /><link rel="prev" title="Installation" href="../installation/installation.html" />
+<link rel="index" title="Index" href="../../genindex.html" /><link rel="search" title="Search" href="../../search.html" /><link rel="next" title="Python Data Types" href="../datatypes/datatypes.html" /><link rel="prev" title="Python Program to Print Hello World" href="../function_print/print_string.html" />
 
     <!-- Generated with Sphinx 8.2.3 and Furo 2025.07.19 -->
         <title>Variables in Python - Python Mega Course 0.1 documentation</title>
@@ -178,7 +178,7 @@
           <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
         </button>
       </div>
-      <label class="toc-overlay-icon toc-header-icon no-toc" for="__toc">
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
         <div class="visually-hidden">Toggle table of contents sidebar</div>
         <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
       </label>
@@ -206,8 +206,8 @@
 <li class="toctree-l1"><a class="reference internal" href="../../postgresql/index.html">PostgreSQL</a></li>
 <li class="toctree-l1 current has-children"><a class="reference internal" href="../index.html">Python</a><input checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of Python</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="../introduction/introduction.html">Introduction</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../introduction/introduction.html#what-is-python-used-for">What is Python Used For?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../installation/installation.html">Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../function_print/print_string.html">Python Program to Print Hello World</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Variables in Python</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../datatypes/datatypes.html">Python Data Types</a></li>
 </ul>
@@ -215,6 +215,8 @@
 <li class="toctree-l1"><a class="reference internal" href="../../fastapi/index.html">FastAPI</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../docker/index.html">Docker</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../devops/index.html">DevOps</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../cicd/index.html">CI/CD</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../git/index.html">Git</a></li>
 </ul>
 
 </div>
@@ -249,7 +251,7 @@
               <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
             </button>
           </div>
-          <label class="toc-overlay-icon toc-content-icon no-toc" for="__toc">
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
             <div class="visually-hidden">Toggle table of contents sidebar</div>
             <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
           </label>
@@ -264,6 +266,66 @@
 <span class="nb">print</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
 </pre></div>
 </div>
+<section id="displaying-variables">
+<h2>Displaying Variables<a class="headerlink" href="#displaying-variables" title="Link to this heading">¶</a></h2>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Displaying variables</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Value of x:&quot;</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Name:&quot;</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="using-print-displaying-variables">
+<h2>Using print() Displaying Variables<a class="headerlink" href="#using-print-displaying-variables" title="Link to this heading">¶</a></h2>
+<p><strong>1. Using Commas (Simple Concatenation)</strong></p>
+<blockquote>
+<div><p>The simplest way is to separate the string and the variable with a comma. The print() function automatically adds a space between each item.</p>
+</div></blockquote>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="s2">&quot;Alice&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello, &quot;</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="literal-block highlight-text notranslate"><div class="highlight"><pre><span></span>Hello, Alice
+</pre></div>
+</div>
+<p><strong>2. Using f-strings (Formatted String Literals)</strong></p>
+<blockquote>
+<div><p><strong>F-strings</strong> are the modern, recommended way to format strings in Python 3.6 and later. You prefix the string with an f and place the variable name inside curly braces {}. This is both clean and powerful.</p>
+</div></blockquote>
+<p><strong>The .format() Method</strong></p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">name</span> <span class="o">=</span> <span class="s2">&quot;Bob&quot;</span>
+<span class="n">age</span> <span class="o">=</span> <span class="mi">25</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;My name is </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> and I am </span><span class="si">{</span><span class="n">age</span><span class="si">}</span><span class="s2"> years old.&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="literal-block highlight-text notranslate"><div class="highlight"><pre><span></span>My name is Bob and I am 25 years old.
+</pre></div>
+</div>
+<p><strong>You can even perform simple expressions inside the curly braces.</strong></p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">price</span> <span class="o">=</span> <span class="mf">19.99</span>
+<span class="n">quantity</span> <span class="o">=</span> <span class="mi">3</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Total cost: $</span><span class="si">{</span><span class="n">price</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">quantity</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="literal-block highlight-text notranslate"><div class="highlight"><pre><span></span>Total cost: $59.97
+</pre></div>
+</div>
+<p>Here, <code class="docutils literal notranslate"><span class="pre">:.2f</span></code> is a format specifier that rounds the result to two decimal places.</p>
+<p><strong>The</strong> <code class="docutils literal notranslate"><span class="pre">.format()</span></code> <strong>Method</strong></p>
+<p>The <code class="docutils literal notranslate"><span class="pre">.format()</span></code> method is an older but still common way to format strings. You use curly braces <code class="docutils literal notranslate"><span class="pre">{}</span></code> as placeholders within the string and then call <code class="docutils literal notranslate"><span class="pre">.format()</span></code> on the string, passing the variables as arguments.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">city</span> <span class="o">=</span> <span class="s2">&quot;New York&quot;</span>
+<span class="n">temp</span> <span class="o">=</span> <span class="mi">72</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;The temperature in </span><span class="si">{}</span><span class="s2"> is </span><span class="si">{}</span><span class="s2"> degrees.&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">city</span><span class="p">,</span> <span class="n">temp</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Output:</strong></p>
+<div class="literal-block highlight-text notranslate"><div class="highlight"><pre><span></span>The temperature in New York is 72 degrees.
+</pre></div>
+</div>
+<p><strong>String Concatenation (+)</strong></p>
+</section>
 </section>
 
         </article>
@@ -280,14 +342,14 @@
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="../installation/installation.html">
+          <a class="prev-page" href="../function_print/print_string.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Installation</div>
+                <div class="title">Python Program to Print Hello World</div>
                 
               </div>
             </a>
@@ -309,8 +371,28 @@
         
       </footer>
     </div>
-    <aside class="toc-drawer no-toc">
+    <aside class="toc-drawer">
       
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Variables in Python</a><ul>
+<li><a class="reference internal" href="#displaying-variables">Displaying Variables</a></li>
+<li><a class="reference internal" href="#using-print-displaying-variables">Using print() Displaying Variables</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
       
       
     </aside>
